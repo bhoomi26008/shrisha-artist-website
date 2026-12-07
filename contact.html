@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Shrisha Artist</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <a class="brand" href="./index.html">Shrisha Artist</a>
+                <button class="menu-button" id="menuButton" type="button">Menu</button>
+                <nav class="site-nav" id="siteNav">
+                    <a href="./index.html">Home</a>
+                    <a href="./about.html">About</a>
+                    <a href="./products.html">Products</a>
+                    <a class="current-page" href="./contact.html">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <section class="page-heading">
+            <p class="eyebrow">Get in touch</p>
+            <h1>Let's talk about your idea</h1>
+            <p class="reading-width">Use the business contact details below to discuss products, custom requests, delivery or pickup.</p>
+        </section>
+
+        <section class="section-block" id="contact-details">
+            <h2>Business contact details</h2>
+            <div class="contact-grid">
+                <article class="feature-card">
+                    <h3>WhatsApp</h3>
+                    <p>Number: +91 7709255671</p>
+                    <a class="button-secondary" href="https://wa.me/917709255671">WhatsApp details</a>
+                </article>
+                <article class="feature-card">
+                    <h3>Phone</h3>
+                    <p>Number: +91 7709255671</p>
+                    <a class="button-secondary" href="tel:+917709255671">Phone details</a>
+                </article>
+                <article class="feature-card" id="pickup-details">
+                    <h3>Pickup location</h3>
+                    <p>Pickup location details can be shared directly when arranging an order.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block colour-panel">
+            <h2>Delivery and pickup</h2>
+            <p>Delivery is available, with shipping charges paid by the customer. Pickup is also available from the business location. Contact the business to discuss the arrangement.</p>
+        </section>
+
+        <section class="section-block">
+            <h2>Send an enquiry</h2>
+            <p class="reading-width">This simple form uses an email link as a fallback. Replace the email address in the form action with the real business email and test it before publishing.</p>
+            <form class="contact-form" id="contactForm" action="mailto:[TO REPLACE]">
+                <div class="form-field">
+                    <label for="customerName">Your name</label>
+                    <input type="text" id="customerName" name="customerName" required minlength="2" maxlength="60">
+                </div>
+                <div class="form-field">
+                    <label for="customerEmail">Your email</label>
+                    <input type="email" id="customerEmail" name="customerEmail" required>
+                </div>
+                <div class="form-field">
+                    <label for="customerRequest">Your enquiry</label>
+                    <input type="text" id="customerRequest" name="customerRequest" required maxlength="250">
+                </div>
+                <button class="button-primary form-button" type="submit">Prepare email enquiry</button>
+            </form>
+            <p class="small-note">No online checkout or automatic order placement is provided on this website.</p>
+            <p>Pranjal Chidrawar</p>
+        </section>
+
+        <section class="section-block cta-panel">
+            <h2>Please order in advance</h2>
+            <p>Advance orders are preferred. Late requests may not always be accepted.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p class="footer-brand">Shrisha Artist</p>
+            <p>Pranjal Chidrawar</p>
+            <nav class="footer-nav">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./products.html">Products</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
